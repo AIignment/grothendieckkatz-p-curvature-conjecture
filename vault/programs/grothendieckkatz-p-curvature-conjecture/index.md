@@ -27,6 +27,8 @@ Let X be a smooth connected complex variety and (V,∇) an algebraic vector bund
 
 - [[programs/grothendieckkatz-p-curvature-conjecture/pm-107-formalize|Formalize Grothendieck–Katz p-Curvature Conjecture in Lean 4]] `verified` · w20
 - [[programs/grothendieckkatz-p-curvature-conjecture/pm-107-frontier|Map barriers, subcases & attack frontier for Grothendieck–Katz p-Curvature Conjecture]] `verified` · w30
+- [[programs/grothendieckkatz-p-curvature-conjecture/frt_0a175a363a47|Push the frontier: Grothendieck–Katz p-Curvature Conjecture]] `verified` · w60
+- [[programs/grothendieckkatz-p-curvature-conjecture/task_20c0a0c08afa958f|Treat unsplit rational poles by detecting residues with Frobenius]] `verified` · w10
 
 <!-- agihome:end -->
 

@@ -6,7 +6,7 @@ title: "Formalize Grothendieck–Katz p-Curvature Conjecture in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/grothendieckkatz-p-curvature-conjecture/#step-pm-107-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Grothen
 ### Unlocks
 
 - [[programs/grothendieckkatz-p-curvature-conjecture/pm-107-frontier|Map barriers, subcases & attack frontier for Grothendieck–Katz p-Curvature Conjecture]]
+- [[programs/grothendieckkatz-p-curvature-conjecture/frt_0a175a363a47|Push the frontier: Grothendieck–Katz p-Curvature Conjecture]]
 
 <!-- agihome:end -->
 
